@@ -1,0 +1,37 @@
+tee {a..e}.cpp < makra.cpp
+
+if including atcoder filles
+
+use .hpp and not .h
+
+Command if using -> kor file.cpp -I.
+
+to expand the header -> python3 expand.py file.cpp
+
+alias kor='g++ -std=c++17 -DKORREKTOR -O2'
+
+"General editor settings
+set tabstop=4
+set nocompatible
+set shiftwidth=4
+set softtabstop=4
+set expandtab
+set autoindent
+set smartindent
+set ruler
+set showcmd
+set incsearch
+set shellslash
+set number
+"hi LineNr ctermbg=grey
+set mouse=a
+"set relativenumber
+syntax on
+filetype indent on
+"filetype off
+
+
+"keybindings
+"inoremap {<CR>  {<CR>}<Esc>O
+inoremap <C-s> <Esc>:w<CR>
+set belloff=all
