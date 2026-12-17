@@ -33,5 +33,5 @@ filetype indent on
 
 "keybindings
 "inoremap {<CR>  {<CR>}<Esc>O
-inoremap <C-s> <Esc>:w<CR>
+inoremap <C-s> <Esc>:wq<CR>
 set belloff=all
